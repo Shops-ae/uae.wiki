@@ -1,0 +1,1 @@
+Shops.ae is a [super-fast product search engine](https://shops.ae/) which offers visitors a complete and intuitive interface with a visible searchbar. Shops.ae does not sell its own products and also places no advertising banners. The mission of Shops.ae is to offer all products and services in the market in the most relevant, transparent and agile way possible.
